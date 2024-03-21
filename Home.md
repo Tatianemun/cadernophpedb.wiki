@@ -1,6 +1,6 @@
 # Caderno PHP e banco de dados da Tatii
 
-Tutorial 1: Olá mundo php
+# Tutorial 1: Olá mundo php
 Como criar sua primeira pagina PHP:
 
 * Tópicos:
