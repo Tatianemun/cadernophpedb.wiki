@@ -1,7 +1,7 @@
 # Caderno PHP e banco de dados da Tatii
 
 ## Tutorial 1: Olá mundo php
-Como criar sua primeira pagina PHP:
+Como criar sua primeira página PHP:
 
 * Tópicos:
 * Baixar e Instalar o XAMPP
