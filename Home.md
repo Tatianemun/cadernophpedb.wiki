@@ -4,7 +4,7 @@
 Como criar sua primeira página PHP:
 
 * Tópicos:
-* Baixar e Instalar o XAMPP
+  * Baixar e Instalar o XAMPP
 
 É preciso baixar o instalador do site: https://www.apachefriends.org/pt_br/index.html
 
