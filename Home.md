@@ -13,9 +13,7 @@ Como criar sua primeira página PHP:
 
 * Criar arquivo index.php no VSCode
 
-Entre no Explorador de Arquivos do seu computador e crie uma pasta em Documentos;
-Abra o aplicativo VSCode e entre na pasta Documentos do Explorador de Arquivo e mova a pasta que você criou na parte Explorer do VSCode;
-Em seguida, aperte no novo arquivo que fica do lado do nome da pasta, e crie o "index.php".
+Abra o Explorador de Arquivos e crie uma pasta nova, de preferencia na aba "Documentos". Após, abra o aplicativo VSCode e adicione sua pasta nova no Workspace. Com a pasta adicionada você seleciona a opção "novo arquivo" e dar o nome do arquivo de "index.php".
 
 
 
