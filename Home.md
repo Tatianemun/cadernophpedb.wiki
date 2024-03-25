@@ -19,6 +19,7 @@ Abra o Explorador de Arquivos e crie uma pasta nova, de preferencia na aba "Docu
 
 
 * Criar um arquivo  básico HTML:5
+
 Com a sua nova pasta aberta no Workspace e o arquivo "index.php" aberto, escreva na primeira linha do novo arquivo "html5" e selecione a opção "html:5".
 
 * Inserir a tag PHP
