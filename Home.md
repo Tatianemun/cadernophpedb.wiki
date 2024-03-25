@@ -10,6 +10,7 @@ Como criar sua primeira página PHP:
 
 * Rodar o Apache e o MySQL
 
+Depois de instalado você acessa o Explorador de Arquivos do seu computador, entra no "Disco Local", acessa a pasta "xampp". Dentro da pasta "xampp" você procura o arquivo "xampp-control.exe". Com o xampp rodando você aperta "Star" nas opções Apache e MySQL.
 
 * Criar arquivo index.php no VSCode
 
