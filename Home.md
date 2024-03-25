@@ -23,4 +23,6 @@ Abra o Explorador de Arquivos e crie uma pasta nova, de preferencia na aba "Docu
 Com a sua nova pasta aberta no Workspace e o arquivo "index.php" aberto, escreva na primeira linha do novo arquivo "html5" e selecione a opção "html:5".
 
 * Inserir a tag PHP
+
+Dentro do seu novo arquivo e com o HTML:5 criado, você vai até a tag "< body >" e escrever "<?php".
 * Inserir comando ECHO
