@@ -34,6 +34,7 @@ Abaixo da tag "<?php" você escreve o comando "echo" vai abrir aspas, e escreva 
 
 * Tópicos:
 * Execute o tutorial 1 e faça uma pequena alteração no comando abaixo:
+
 * Inserir comando ECHO
 
 Abaixo da tag "<?php" você escreve o comando "echo" vai abrir aspas, e escreva o que deseja e fechar aspas. Depois coloque um ponto final e escreva "<br>" e coloque ponto e vírgula.
