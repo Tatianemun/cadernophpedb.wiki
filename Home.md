@@ -29,22 +29,27 @@ Dentro do seu novo arquivo e com o HTML:5 criado, você vai até a tag "< body >
 Abaixo da tag "<?php" você escreve o comando "echo" vai abrir aspas, e escreva o que deseja e fechar aspas.
 
 
-Tutorial 2: Como criar uma conexão entre o banco de dados mysql e uma página php
+# Tutorial 2: Como criar uma conexão entre o banco de dados mysql e uma página php
 
-Passo a passo para criar uma  conexão entre um banco de dados mysql e uma página php:
+## Passo a passo para criar uma  conexão entre um banco de dados mysql e uma página php:
 
-* Tópicos 
+* Tópicos:
 * Execute o tutorial 1 e faça uma pequena alteração no comando abaixo:
 * Inserir comando ECHO
+
 Abaixo da tag "<?php" você escreve o comando "echo" vai abrir aspas, e escreva o que deseja e fechar aspas. Depois coloque um ponto final e escreva "<br>" e coloque ponto e vírgula.
+
 * Digitar o nome das variáveis 
+
 Dentro do <?php, faça dessa maneira:
 $servidor = "nome do arquivo" ;
 $usuario = "nome do usuário" ;
 $senha = "a senha" ;
 $nomedb = "nome do banco de dados" ;
 Sempre coloque ponto e vírgula após as aspas.
+
 * Digitar a maneira que a conexão será estabelecida
+
 Para isso, dê um espaço e escreva exatamente dessa forma:
 
 $conn = new mysqli ($servidor, $usuario, $senha, $nomedb);
