@@ -61,4 +61,4 @@ echo"Conectado ao banco de dados" . "<br>" ;
 
 * Colocar a pasta no lugar certo
 
-Coloque a sua pasta no arquivo chamado "htdocs" e depois digite "https://localhost/". Troque o "localhost" pelo nome da sua pasta, se tudo estiver certo, aparecerá a mensagem "Conectado ao banco de dados".
+Coloque a sua pasta no arquivo chamado "htdocs" e depois digite "https://localhost/". Troque o "localhost" pelo nome da sua pasta. Se tudo estiver certo, aparecerá a mensagem "Conectado ao banco de dados".
