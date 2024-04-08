@@ -42,22 +42,25 @@ Abaixo da tag "<?php" você escreve o comando "echo" vai abrir aspas, e escreva 
 * Digitar o nome das variáveis 
 
 Dentro do <?php, faça dessa maneira:
+```
 $servidor = "nome do arquivo" ;
 $usuario = "nome do usuário" ;
 $senha = "a senha" ;
 $nomedb = "nome do banco de dados" ;
+```
 Sempre coloque ponto e vírgula após as aspas.
 
 * Digitar a maneira que a conexão será estabelecida
 
 Para isso, dê um espaço e escreva exatamente dessa forma:
-
+```
 $conn = new mysqli ($servidor, $usuario, $senha, $nomedb);
 
 if ($conn->connect_error) {
      die ("Conecao falhou: " . $ conn ->connect_error) ;
 }
 echo"Conectado ao banco de dados" . "<br>" ;
+```
 
 * Colocar a pasta no lugar certo
 
@@ -111,8 +114,7 @@ VALUES ('Fulano','11970807090'),
 ('Beltrano','11990009999'),
 ('Ciclano', '11988281121');
 ```
-
-   É necessário a vírgula para separar um dado de outro e o ponto vírgula para poder executar o código.
+  A vírgula serve para separar um dado de outro e o ponto vírgula para poder executar o código.
 
 * Passo 5
    Se quiser conferir se tudo está certo ou então consultar todos os registros da tabela, é só ir em SQL e colocar esse código:
