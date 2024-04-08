@@ -95,12 +95,17 @@ if ($result->num_rows > 0) { // output data of each row while($row = $result->fe
 
   Preencha os campos solicitados desse modo:
 
-ID INT     PRIMARY, Nome VARCHAR tamanho 50, Telefone VARCHAR tamanho 20; 
+ID INT AUTO_INCREMENT PRIMARY, Nome VARCHAR tamanho 50, Telefone VARCHAR tamanho 20; 
   
   Usando o PRIMARY, os números do ID não serão repetidos e usando o VARCHAR você consegue adicionar caracteres.
 
-
 * Passo 4
 
-  Clique em SQL e selecione o comando "SELECT*"
+  Clique em SQL para inserir todos os dados na tabela. Há uma maneira mais prática de colocar os dados, é essa:
 
+INSERT INTO agenda (Nome, Telefone)
+VALUES ('Fulano', '11970807090'),
+('Beltrano', '11990009999'),
+('Ciclano', '11988281121');
+
+   É necessário a vírgula para separar um dado de outro e o ponto vírgula para poder executar o código.
