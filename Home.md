@@ -95,7 +95,9 @@ if ($result->num_rows > 0) { // output data of each row while($row = $result->fe
 
   Preencha os campos solicitados desse modo:
 
-ID INT AUTO_INCREMENT PRIMARY, Nome VARCHAR tamanho 50, Telefone VARCHAR tamanho 20; 
+```
+ID INT AUTO_INCREMENT PRIMARY, Nome VARCHAR tamanho 50, Telefone VARCHAR tamanho 20;
+``` 
   
   Usando o PRIMARY, os números do ID não serão repetidos e usando o VARCHAR você consegue adicionar caracteres.
 
@@ -115,4 +117,6 @@ VALUES ('Fulano','11970807090'),
 * Passo 5
    Se quiser conferir se tudo está certo ou então consultar todos os registros da tabela, é só ir em SQL e colocar esse código:
 
+```
  SELECT * FROM `agenda`;
+```
