@@ -94,6 +94,7 @@ if ($result->num_rows > 0) { // output data of each row while($row = $result->fe
   Crie uma tabela com o nome "agenda" e com 3 colunas.
 
   Preencha os campos solicitados desse modo:
+
 ID INT     PRIMARY, Nome VARCHAR tamanho 50, Telefone VARCHAR tamanho 20; 
   
   Usando o PRIMARY, os números do ID não serão repetidos e usando o VARCHAR você consegue adicionar caracteres.
