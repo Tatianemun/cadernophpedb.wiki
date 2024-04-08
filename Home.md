@@ -111,3 +111,8 @@ VALUES ('Fulano','11970807090'),
 
 
    É necessário a vírgula para separar um dado de outro e o ponto vírgula para poder executar o código.
+
+* Passo 5
+   Se quiser conferir se tudo está certo ou então consultar todos os registros da tabela, é só ir em SQL e colocar esse código:
+
+ SELECT * FROM `agenda`;
