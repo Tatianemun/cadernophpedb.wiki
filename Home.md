@@ -82,6 +82,7 @@ if ($result->num_rows > 0) { // output data of each row while($row = $result->fe
 * Passo 1
 
   É necessário usar o Xampp, caso não tenha baixado, baixe o instalador do site através desse site: https://www.apachefriends.org/pt_br/index.html
+
   Depois de instalado você acessa o Explorador de Arquivos do seu computador, entra no "Disco Local", acessa a pasta "xampp". Dentro da pasta "xampp" você procura o arquivo "xampp-control.exe". Com o xampp rodando você aperta "Star" nas opções Apache e MySQL.
 
 * Passo 2
@@ -91,6 +92,7 @@ if ($result->num_rows > 0) { // output data of each row while($row = $result->fe
 * Passo 3
 
   Crie uma tabela com o nome "agenda" e com 3 colunas.
+
   Preencha os campos solicitados desse modo:
 ID INT     PRIMARY, Nome VARCHAR tamanho 50, Telefone VARCHAR tamanho 20; 
   
