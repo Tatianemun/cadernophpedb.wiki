@@ -101,7 +101,7 @@ ID INT AUTO_INCREMENT PRIMARY, Nome VARCHAR tamanho 50, Telefone VARCHAR tamanho
 
 * Passo 4
 
-  Clique em SQL para inserir todos os dados na tabela. Há uma maneira mais prática de colocar os dados, é essa:
+  Clique em SQL para inserir todos os dados na tabela. Há uma maneira mais prática de colocar os dados e é essa:
 
  INSERT INTO agenda (Nome, Telefone)
  VALUES ('Fulano', '11970807090'),
